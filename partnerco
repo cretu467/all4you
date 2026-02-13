@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ <title>Wellness cu Partner.Co – Produse alese de medici</title>
+ <style>
+   body {
+     margin: 0;
+     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+     background: #f8f9fa;
+     color: #333;
+     line-height: 1.6;
+   }
+   header {
+     background: linear-gradient(to right, #1e3a8a, #3b82f6);
+     color: white;
+     text-align: center;
+     padding: 60px 20px;
+   }
+   .container {
+     max-width: 1000px;
+     margin: 0 auto;
+     padding: 0 20px;
+   }
+   h1 { font-size: 2.8rem; margin: 0.4em 0; }
+   h2 { font-size: 2.2rem; color: #1e40af; }
+   .section {
+     padding: 60px 0;
+     text-align: center;
+   }
+   .highlight {
+     background: #eff6ff;
+     border-radius: 12px;
+     padding: 40px 20px;
+     margin: 30px 0;
+   }
+   .cta-button {
+     display: inline-block;
+     background: #10b981;
+     color: white;
+     font-size: 1.3rem;
+     font-weight: bold;
+     padding: 16px 40px;
+     border-radius: 50px;
+     text-decoration: none;
+     margin: 20px 0;
+     box-shadow: 0 6px 20px rgba(16,185,129,0.3);
+     transition: all 0.3s;
+   }
+   .cta-button:hover {
+     background: #059669;
+     transform: translateY(-3px);
+     box-shadow: 0 10px 30px rgba(16,185,129,0.4);
+   }
+   .icons {
+     display: flex;
+     justify-content: center;
+     gap: 40px;
+     flex-wrap: wrap;
+     margin: 40px 0;
+   }
+   .icon-item {
+     font-size: 4rem;
+     color: #1d4ed8;
+   }
+   footer {
+     background: #1e293b;
+     color: white;
+     text-align: center;
+     padding: 30px;
+     font-size: 0.9rem;
+   }
+   @media (max-width: 768px) {
+     h1 { font-size: 2.2rem; }
+     .icons { gap: 20px; }
+   }
+ </style>
+</head>
+<body>
+
+ <header>
+   <div class="container">
+     <h1>Doctor's Orders</h1>
+     <p style="font-size: 1.4rem; max-width: 700px; margin: 20px auto;">
+       Descoperă-ți noul obicei preferat de wellness cu produse alese de medici.
+     </p>
+     <a href="https://partner.co/?custid=N7522291" class="cta-button" target="_blank">
+       Vezi produsele și înscrie-te acum →
+     </a>
+   </div>
+ </header>
+
+ <section class="section">
+   <div class="container">
+     <h2>Natura + Știința = Nutriție reimaginată</h2>
+     <p style="font-size: 1.3rem; max-width: 800px; margin: 0 auto 40px;">
+       De la livezi de noni la mazăre cultivată în fermă pentru proteina noastră –
+       oamenii noștri de știință aleg ce e mai bun din natură și combină cu știința
+       modernă pentru a-ți oferi esențiale de nutriție de calitate superioară.
+     </p>
+
+     <div class="icons">
+       <div class="icon-item">🌿</div>
+       <div class="icon-item">🧬</div>
+       <div class="icon-item">🥬</div>
+       <div class="icon-item">💪</div>
+       <div class="icon-item">⭐</div>
+     </div>
+   </div>
+ </section>
+
+ <section class="section highlight">
+   <div class="container">
+     <h2>Împărtășește-ți pasiunea pentru sănătate și câștigă</h2>
+     <p style="font-size: 1.4rem; max-width: 800px; margin: 0 auto 30px;">
+       Devino partener și primește comision pentru fiecare produs recomandat.
+       Plus bonusuri atractive și chiar vacanțe de vis.
+     </p>
+     <a href="https://partner.co/?custid=N7522291" class="cta-button" target="_blank" style="background:#7c3aed;">
+       Începe acum – Vezi planul de câștig →
+     </a>
+   </div>
+ </section>
+
+ <footer>
+   <p>Acest site este independent și promovează link-ul tău de referral Partner.Co<br>
+   Toate drepturile aparțin Partner.Co™ • <a href="https://partner.co/?custid=N7522291" style="color:#93c5fd;">partner.co/?custid=N7522291</a></p>
+ </footer>
+
+</body>
+</html>
